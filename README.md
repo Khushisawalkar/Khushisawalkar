@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 Backend-focused developer with strong foundations in Java & Python<br>⚙️ Skilled in Spring Boot, MySQL, C++, and Embedded C<br>📊 Solid understanding of Data Structures, OOP & System Design<br>🤖 Building intelligent systems combining software, data & electronics<br>🔬 Interested in scalable backend architecture and applied AI<br>🚀 Continuously learning and preparing for global tech opportunities
+💻 Backend-focused developer with strong foundations in Java & Python<br>⚙️ Skilled in Spring Boot, MySQL, C++ <br>📊 Solid understanding of Data Structures, OOP & System Design<br>🤖 Building intelligent systems combining software, data & electronics<br>🔬 Interested in scalable backend architecture and applied AI<br>🚀 Continuously learning and preparing for global tech opportunities
 
 
 ## 🌐 Socials:
