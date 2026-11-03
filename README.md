@@ -3,8 +3,8 @@
 ## 💫 About Me
 
 💻 Software Engineering enthusiast who enjoys building reliable applications, backend systems, and solving real-world problems through code.<br>
-⚙️ Passionate about Backend Development, Linux, Operating Systems, Networking, Infrastructure Engineering, and Embedded Systems.<br>
-🚀 Building projects across software development, automation, virtualization, electronics, and system-level engineering.<br>
+⚙️ Passionate about Backend Development, Linux, Operating Systems, Networking.<br>
+🚀 Building projects across software development, virtualization, electronics, and system-level engineering.<br>
 🧠 Curious about AI, prompt engineering, system design, and transforming ideas into meaningful projects.<br>
 🎨 Digital artist, anime editor, sketch artist, and music enthusiast who loves blending creativity with technology.<br>
 🌱 Always building, always learning, and always creating.
@@ -49,7 +49,6 @@
 
 ![Proteus](https://img.shields.io/badge/Proteus-1A73E8?style=for-the-badge)
 ![MPLAB](https://img.shields.io/badge/MPLAB-CC0000?style=for-the-badge)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ### 📊 Data & AI
 
